@@ -1,6 +1,6 @@
-## User Documentation
+## General Documentation
 - [Home](Home)
 
-## Technical Documentation
+## Advanced Documentation
 - [Maps](Maps)
 - [Hosting Methods](Hosting Methods)
